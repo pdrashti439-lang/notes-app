@@ -1,0 +1,29 @@
+venv/
+.env
+__pycache__/
+*.pyc
+# Frontend
+node_modules/
+dist/
+
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+# Environment secrets
+.env
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
